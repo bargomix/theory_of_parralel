@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/bargomix/Documents/secondcourse/parallel/one.cpp" "CMakeFiles/sin_array.dir/one.cpp.o" "gcc" "CMakeFiles/sin_array.dir/one.cpp.o.d"
+  "/home/bargomix/Documents/secondcourse/parallel/firsttask/one.cpp" "CMakeFiles/sin_array.dir/one.cpp.o" "gcc" "CMakeFiles/sin_array.dir/one.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

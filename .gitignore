@@ -1,0 +1,25 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+.vs/
+.vscode/
+
+# Executables
+*.exe
+*.out
+sin_array
+sin_array.exe
+
+# Object files
+*.o
+*.obj
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
