@@ -1,3 +1,0 @@
-/home/bargomix/Documents/secondcourse/parallel/firsttask/build/CMakeFiles/sin_array.dir
-/home/bargomix/Documents/secondcourse/parallel/firsttask/build/CMakeFiles/edit_cache.dir
-/home/bargomix/Documents/secondcourse/parallel/firsttask/build/CMakeFiles/rebuild_cache.dir
